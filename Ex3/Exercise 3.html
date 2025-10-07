@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Head First Lounge</title>
+    <link rel="icon" href="logo.ico" type="image/x-icon">
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d2b48c;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: white;
+            border: 3px solid #333;
+            padding: 0;
+        }
+        
+        header {
+            background-color: #7eb8da;
+            padding: 20px 30px;
+            border-bottom: 3px solid #333;
+        }
+        
+        header img {
+            width: 150px;
+        }
+        
+        header:hover {
+            background-color: #6aa3c4;
+        }
+        
+        .content {
+            padding: 30px;
+        }
+        
+        h1 {
+            color: #c8545d;
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            color: #c8545d;
+            font-size: 1.5em;
+            margin-top: 30px;
+        }
+        
+        .intro {
+            background-color: #d4e9f7;
+            padding: 20px;
+            border-left: 4px solid #7eb8da;
+            margin: 20px 0;
+        }
+        
+        p {
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        a {
+            color: #7eb8da;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        a:hover {
+            color: #c8545d;
+            text-decoration: underline;
+        }
+        
+        .specials {
+            margin-top: 30px;
+        }
+        
+        .drink-item {
+            margin: 30px 0;
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+        }
+        
+        .drink-item img {
+            width: 80px;
+            height: auto;
+        }
+        
+        .drink-info h3 {
+            color: #c8545d;
+            margin: 0 0 10px 0;
+        }
+        
+        .drink-info p {
+            margin: 0;
+        }
+        
+        .playlist {
+            background-color: #f5f5f5;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        
+        .playlist h3 {
+            color: #c8545d;
+            margin-top: 0;
+        }
+        
+        .playlist ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+        
+        .playlist li {
+            margin: 8px 0;
+        }
+        
+        footer {
+            text-align: center;        
+            font-size: 14px;           
+            color: #555;               
+            margin-top: 40px;          
+            padding: 10px 0;           
+            border-top: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="https://www.oreilly.com/api/v2/epubs/urn:orm:book:9781449309466/files/httpatomoreillycomsourceoreillyimages1599195.png.jpg" alt="Head First Lounge Logo">
+        </header>
+        
+        <div class="content">
+            <h1>Welcome to the Head First Lounge</h1>
+            
+            <p>The Head First Lounge is, no doubt, the biggest trendsetter in Webville. Stop in to sample the eclectic offering of elixirs, teas, and coffees, or stay a bit longer and enjoy the multicultural culinary menu that is personally a harmony of delight, texture, and color sure to fill your senses and warm your heart.</p>
+            
+            <div class="intro">
+                <p>Our doorman is the happy-go-lucky centipede! Hopefully you can enter with a moustache (admittance code this week). Whether you're just dropping by to visit or intending an everlasting and (likely) aimless evening amid friendly and neighborly atmosphere or even if you're merely stopping by for a business dinner.</p>
+                <p>During your stay, please be assured of service par excellence from our eclectic staff, all trained to keep you happy at all times. Oh, and feel free to <a href="mailto:info@headfirstlounge.com">email us</a>!</p>
+            </div>
+            
+            <p>And, if you'd like to experience an unforgettable evening, come join us for our weekly special! Along with our standard menu, this week we're featuring <a href="#specials">advance electives</a> for you and yours to revel over. Plus we've added the ambiance of stimulating live music and you're guaranteed to have a great evening!</p>
+            
+            <div class="specials" id="specials">
+                <h2>Weekly Elixir Specials</h2>
+                
+                <div class="drink-item">
+                    <img src="https://theiceco.co.uk/wp-content/uploads/2024/04/bourbon-limoncello-breeze-cocktail-recipe-500x500.webp" alt="Lemon Breeze">
+                    <div class="drink-info">
+                        <h3>Lemon Breeze</h3>
+                        <p>The ultimate healthy drink, this elixir combines fresh lemonade, limeade, and vitamins with a twist of lemon zest in a smooth citrus wonder that will really your immune system going all day and all night.</p>
+                    </div>
+                </div>
+                
+                <div class="drink-item">
+                    <img src="https://thucphamplaza.com/wp-content/uploads/products_img/libbey-70855-demo-400x400.jpg.webp" alt=" ">
+                    <div class="drink-info">
+                        <h3>Chai Chiller</h3>
+                        <p>Not your traditional chai, this elixir mixes mate with chai spice and adds an extra chocolate kick for a caffeinated taste sensation on ice.</p>
+                    </div>
+                </div>
+                
+                <div class="drink-item">
+                    <img src="https://storage.googleapis.com/dam-bks-prd-1385851.bks.prd.v8.commerce.mi9cloud.com/Images/Recipes/2024-Sept-Oct-CC_Witches-Brew-Cocktail-600x360.webp" alt="Black Brain Brew">
+                    <div class="drink-info">
+                        <h3>Black Brain Brew</h3>
+                        <p>Need to boost your memory? Try our Black Brain Brew elixir, made with black beans soaking tea and just a touch of espresso. Your brain will thank you for the boost.</p>
+                    </div>
+                </div>
+                
+                <p>Join us any evening for these and all our other elixirs in our cozy lounge, and we season, it's good stuff. Just for you, we keep a lot here on the side, updated weekly. Enjoy!</p>
+            </div>
+            
+            <div class="playlist">
+                <h3>What's playing at the Lounge</h3>
+                <p>We're frequently asked about the music we play at the lounge, and no wonder. It's good stuff. Just for you, we keep a list here on the site, updated weekly. Enjoy!</p>
+                <ul>
+                    <li>Buddha Bar, Claude Challe</li>
+                    <li>When It Falls, Zero 7</li>
+                    <li>Earth 7, L.T.J. Bukem</li>
+                    <li>Le Roi Est Mort, Vive Le Roi!, Enigma</li>
+                    <li>Music for Airports, Brian Eno</li>
+                    <li>Goodbye Country, Hello Nightclub</li>
+                </ul>
+                <p>All trademarks and registered trademarks appearing on this site are the property of their respective owners.</p>
+            </div>
+        </div>
+        
+       <footer>
+            <p>© 2012, Head First Lounge</p>
+            <p>All trademarks and registered trademarks appearing on this site are the property of their respective owners.</p>
+       </footer>
+    </div>
+</body>
+</html>
